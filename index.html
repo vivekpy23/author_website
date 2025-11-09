@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Sinha | Author Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        thriller: {
+                            base: '#0c0c0c',
+                            dark: '#151515',
+                            accent: '#cba135',
+                            muted: '#9ca3af',
+                            light: '#e5e5e5',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        heading: ['Cinzel', 'serif'],
+                    },
+                    backgroundImage: {
+                        'noise': 'url("data:image/svg+xml,%3Csvg viewBox=%270 0 400 400%27 xmlns=%27http://www.w3.org/2000/svg%27%3E%3Cfilter id=%27noiseFilter%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%270.9%27 numOctaves=%273%27 stitchTiles=%27stitch%27/%3E%3C/filter%3E%3Crect width=%27100%25%27 height=%27100%25%27 filter=%27url(%23noiseFilter)%27 opacity=%270.05%27/%3E%3C/svg%3E")',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Simple utility to hide/show tabs */
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+    </style>
+</head>
+<body class="bg-thriller-base font-sans text-thriller-muted antialiased bg-noise flex flex-col min-h-screen">
+
+    <!-- Header Container -->
+    <div class="bg-thriller-base/95 backdrop-blur-sm border-b border-white/5 pt-6 pb-0 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col items-center">
+            <!-- Logo Area -->
+            <div class="mb-4 text-center">
+                 <a href="#" onclick="showTab('home')" class="font-heading text-2xl md:text-3xl font-bold text-thriller-light tracking-widest">
+                    VIVEK <span class="text-thriller-accent">SINHA</span>
+                </a>
+            </div>
+            
+            <!-- New Navigation Banner - ALWAYS VISIBLE -->
+            <nav class="w-full bg-white py-2 px-2 md:py-3 md:px-4 rounded-sm flex justify-center shadow-md overflow-x-auto">
+                <div class="flex space-x-2 md:space-x-4 text-xs md:text-sm font-medium text-thriller-base whitespace-nowrap">
+                    <button onclick="showTab('home')" id="nav-home" class="nav-link px-3 py-2 md:px-4 rounded-md hover:bg-gray-100 transition-colors duration-200 bg-gray-200 font-semibold">Home</button>
+                    <button onclick="showTab('books')" id="nav-books" class="nav-link px-3 py-2 md:px-4 rounded-md hover:bg-gray-100 transition-colors duration-200">Books</button>
+                    <button onclick="showTab('blog')" id="nav-blog" class="nav-link px-3 py-2 md:px-4 rounded-md hover:bg-gray-100 transition-colors duration-200">Blog</button>
+                    <button onclick="showTab('about')" id="nav-about" class="nav-link px-3 py-2 md:px-4 rounded-md hover:bg-gray-100 transition-colors duration-200">About</button>
+                    <button onclick="showTab('contact')" id="nav-contact" class="nav-link px-3 py-2 md:px-4 rounded-md hover:bg-gray-100 transition-colors duration-200">Contact</button>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-grow">
+
+        <!-- ==================== HOME TAB ==================== -->
+        <div id="home" class="tab-content active">
+            <!-- Hero Section -->
+            <header class="relative min-h-[80vh] flex items-center py-16 overflow-hidden border-b border-white/5">
+                <div class="max-w-6xl mx-auto px-6 w-full grid lg:grid-cols-12 gap-12 items-center relative z-10">
+                    <div class="lg:col-span-7 order-2 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-left">
+                        <h1 class="font-heading text-4xl sm:text-6xl lg:text-7xl leading-none mb-6 text-thriller-light">
+                            WHAT <br>
+                            <span class="text-thriller-accent font-bold">STONE</span> REMEMBERS
+                        </h1>
+                        <div class="h-1 w-20 bg-thriller-accent mb-8"></div>
+                        <h2 class="text-sm md:text-base tracking-[0.25em] uppercase text-thriller-light/90 mb-8 font-semibold leading-loose">
+                            A Forgotten Curse. <br class="md:hidden"> A Cosmic Clock. <br class="md:hidden"> A Trail Carved in Stone.
+                        </h2>
+                        <p class="text-lg md:text-xl max-w-xl leading-relaxed mb-10 text-thriller-muted">
+                            Unearth a mystery buried for centuries. When history refuses to stay in the past, the cost of remembering might be deadly.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                            <a href="https://www.amazon.in/WHAT-STONE-REMEMBERS-FORGOTTEN-CURSE/dp/B0FL2RXY3X" target="_blank" class="bg-thriller-accent hover:bg-yellow-600 text-thriller-base font-bold py-4 px-8 transition-all duration-300 text-sm uppercase tracking-widest flex items-center justify-center">
+                                Buy on Amazon
+                            </a>
+                            <button onclick="showTab('books')" class="border border-thriller-muted/30 hover:border-thriller-light text-thriller-light font-bold py-4 px-8 transition-all duration-300 text-sm uppercase tracking-widest text-center">
+                                Explore the Book
+                            </button>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center lg:justify-end">
+                        <div class="relative w-full max-w-xs lg:max-w-md aspect-[3/4] flex items-center justify-center">
+                            <!-- Adjusted positioning of the border -->
+                            <div class="absolute inset-0 top-4 left-4 border-2 border-thriller-accent/20 -z-10"></div>
+                            <img src="WSR_PB.PNG" onerror="this.src='https://m.media-amazon.com/images/I/61u+C5QnS3L._SY466_.jpg'" alt="What The Stone Remembers Book Cover" class="shadow-2xl shadow-black relative z-10 max-h-full max-w-full object-contain">
+                        </div>
+                    </div>
+                </div>
+            </header>
+        </div>
+
+        <!-- ==================== BOOKS TAB ==================== -->
+        <div id="books" class="tab-content">
+            <section class="py-20 bg-thriller-dark min-h-[80vh]">
+                <div class="max-w-6xl mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="font-heading text-3xl md:text-4xl text-thriller-light">Books by Vivek Sinha</h2>
+                        <div class="h-1 w-20 bg-thriller-accent mx-auto mt-6"></div>
+                    </div>
+                    <div class="grid md:grid-cols-12 gap-12 items-start">
+                        <div class="md:col-span-4">
+                            <div class="relative w-full aspect-[3/4] flex items-center justify-center">
+                                <img src="WSR_PB.PNG" onerror="this.src='https://m.media-amazon.com/images/I/61u+C5QnS3L._SY466_.jpg'" alt="What The Stone Remembers Book Cover" class="shadow-2xl shadow-black w-full max-h-full max-w-full object-contain mx-auto md:mx-0">
+                            </div>
+                        </div>
+                        <div class="md:col-span-8">
+                            <h3 class="font-heading text-3xl text-thriller-light mb-4">What Stone Remembers</h3>
+                            <p class="text-thriller-accent font-bold uppercase tracking-widest text-sm mb-6">A Forgotten Curse. A Cosmic Clock. A Trail Carved in Stone.</p>
+                            <div class="prose prose-invert text-thriller-muted mb-8">
+                                <p>In a world where history is more than just memories, an ancient stone resurfaces, bringing with it a curse long forgotten by mankind. As the boundaries between the past and present begin to blur, those who come into contact with the stone find themselves ensnared in a perilous web of dark magic and ancient vendettas.</p>
+                                <p>They must race against time to unravel the stone's cryptic origins before history repeats itself—with deadly consequences.</p>
+                            </div>
+                            <a href="https://www.amazon.in/WHAT-STONE-REMEMBERS-FORGOTTEN-CURSE/dp/B0FL2RXY3X" target="_blank" class="inline-block bg-thriller-accent hover:bg-yellow-600 text-thriller-base font-bold py-3 px-6 transition-all duration-300 text-sm uppercase tracking-widest">
+                                Buy Now
+                            </a>
+                             <div class="mt-12 border-t border-white/10 pt-12 grid md:grid-cols-3 gap-6">
+                                <div class="bg-thriller-base p-6 border border-white/5 flex flex-col">
+                                    <div class="text-thriller-accent mb-2">★★★★★</div>
+                                    <p class="italic text-sm mb-4 flex-grow">"A fast-paced thriller that brilliantly blends history, mythology, and mystery, keeping you hooked till the very end."</p>
+                                    <span class="text-xs font-bold uppercase tracking-widest text-thriller-muted">- Amazon Review</span>
+                                </div>
+                                <div class="bg-thriller-base p-6 border border-white/5 flex flex-col">
+                                    <div class="text-thriller-accent mb-2">★★★★★</div>
+                                    <p class="italic text-sm mb-4 flex-grow">"An unputdownable page-turner with well-researched historical elements and a gripping, suspenseful plot."</p>
+                                    <span class="text-xs font-bold uppercase tracking-widest text-thriller-muted">- Amazon Review</span>
+                                </div>
+                                <div class="bg-thriller-base p-6 border border-white/5 flex flex-col">
+                                    <div class="text-thriller-accent mb-2">★★★★★</div>
+                                    <p class="italic text-sm mb-4 flex-grow">"A masterclass in storytelling that seamlessly weaves ancient secrets into a modern-day thriller."</p>
+                                    <span class="text-xs font-bold uppercase tracking-widest text-thriller-muted">- Amazon Review</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== BLOG TAB ==================== -->
+        <div id="blog" class="tab-content">
+            <section class="py-20 bg-thriller-base min-h-[80vh]">
+                <div class="max-w-4xl mx-auto px-6 text-center">
+                     <h2 class="font-heading text-3xl md:text-4xl text-thriller-light mb-6">Latest from the Author</h2>
+                     <p class="text-xl text-thriller-muted mb-12">Thoughts on writing, history, and the mysteries that inspire my stories.</p>
+                     <div class="bg-thriller-dark p-12 border border-white/5 rounded-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-16 h-16 mx-auto text-thriller-accent/50 mb-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
+                        </svg>
+                        <h3 class="text-2xl font-heading text-thriller-light mb-4">Coming Soon</h3>
+                        <p class="text-thriller-muted">Check back later for updates, behind-the-scenes looks at <em>What The Stone Remembers</em>, and more.</p>
+                     </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== ABOUT TAB ==================== -->
+        <div id="about" class="tab-content">
+            <section class="py-24 bg-thriller-base min-h-[80vh]">
+                <div class="max-w-5xl mx-auto px-6">
+                    <div class="flex flex-col md:flex-row gap-12 items-center">
+                        <div class="w-64 h-64 md:w-80 md:h-80 bg-thriller-dark flex-shrink-0 border border-white/10 relative overflow-hidden">
+                             <img src="Gemini_Generated_Image_pwi08bpwi08bpwi0.png" alt="Vivek Sinha Author Photo" class="w-full h-full object-cover object-center shadow-lg">
+                            <div class="absolute top-0 left-0 w-3 h-3 border-t border-l border-thriller-accent"></div>
+                            <div class="absolute bottom-0 right-0 w-3 h-3 border-b border-r border-thriller-accent"></div>
+                        </div>
+                        <div class="flex-1 text-center md:text-left">
+                            <h2 class="font-heading text-4xl text-thriller-light mb-6">Vivek Sinha</h2>
+                            <div class="prose prose-lg prose-invert font-sans text-thriller-muted space-y-6">
+                                <p>
+                                    Vivek Sinha is an author and IT professional with over a decade of experience in the technology industry—and a lifelong fascination with India’s ancient knowledge systems, mythology, and sacred architecture. Born in Bihar, he brings to his writing a unique lens that blends the precision of a technologist with the wonder of a seeker.
+                                </p>
+                                <p>
+                                    His stories explore the quiet intersections of modern life and timeless wisdom, where logic meets faith and the past whispers into the present. Through his writing, Vivek seeks to rekindle curiosity about India’s cultural heritage and the invisible threads connecting human experience across ages.
+                                </p>
+                                <p>
+                                    When not immersed in words or data, he enjoys reading, watching films, playing table tennis or badminton, and listening to music that stirs reflection.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ==================== CONTACT TAB ==================== -->
+        <div id="contact" class="tab-content">
+            <section class="py-24 bg-thriller-dark min-h-[80vh] flex items-center">
+                <div class="max-w-4xl mx-auto px-6 text-center w-full">
+                    <h2 class="font-heading text-4xl text-thriller-light mb-8">Get in Touch</h2>
+                    <p class="text-xl text-thriller-muted mb-4 max-w-2xl mx-auto">
+                        If you need to reach Vivek for speaking enquiries, press fixtures, publishing rights, film or media queries, feedback, or simply to connect, you may email him at <a href="mailto:vksinhawrites@gmail.com" class="text-thriller-accent hover:underline">vksinhawrites@gmail.com</a>.
+                    </p>
+                    <p class="text-xl text-thriller-muted mb-12 max-w-2xl mx-auto">
+                        You may also connect with Vivek via his accounts on social media platforms, as provided below:
+                    </p>
+                    <div class="flex justify-center gap-8">
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/viveksinha.author/" target="_blank" class="group flex flex-col items-center">
+                            <div class="w-16 h-16 bg-thriller-base border border-white/10 rounded-full flex items-center justify-center group-hover:border-thriller-accent transition-colors duration-300">
+                                <svg class="w-8 h-8 text-thriller-muted group-hover:text-thriller-accent transition-colors duration-300" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd"></path></svg>
+                            </div>
+                            <span class="mt-3 text-sm uppercase tracking-widest text-thriller-muted group-hover:text-thriller-light transition-colors duration-300">Instagram</span>
+                        </a>
+                        <!-- Twitter/X -->
+                        <a href="https://x.com/kumarvivek2304" target="_blank" class="group flex flex-col items-center">
+                            <div class="w-16 h-16 bg-thriller-base border border-white/10 rounded-full flex items-center justify-center group-hover:border-thriller-accent transition-colors duration-300">
+                                <svg class="w-7 h-7 text-thriller-muted group-hover:text-thriller-accent transition-colors duration-300" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6823 10.6218L20.2391 3H18.6854L12.9921 9.61788L8.44486 3H3.2002L10.0765 13.0074L3.2002 21H4.75404L10.7663 14.0113L15.5685 21H20.8131L13.6819 10.6218H13.6823ZM11.5541 13.0956L10.8574 12.0991L5.31391 4.16971H7.70053L12.1742 10.5689L12.8709 11.5655L18.6861 19.8835H16.2995L11.5541 13.096V13.0956Z"/></svg>
+                            </div>
+                            <span class="mt-3 text-sm uppercase tracking-widest text-thriller-muted group-hover:text-thriller-light transition-colors duration-300">Twitter/X</span>
+                        </a>
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/vivekpy-sinha/" target="_blank" class="group flex flex-col items-center">
+                            <div class="w-16 h-16 bg-thriller-base border border-white/10 rounded-full flex items-center justify-center group-hover:border-thriller-accent transition-colors duration-300">
+                                <svg class="w-7 h-7 text-thriller-muted group-hover:text-thriller-accent transition-colors duration-300" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </div>
+                            <span class="mt-3 text-sm uppercase tracking-widest text-thriller-muted group-hover:text-thriller-light transition-colors duration-300">LinkedIn</span>
+                        </a>
+                        <!-- Email -->
+                        <a href="mailto:vksinhawrites@gmail.com" class="group flex flex-col items-center">
+                             <div class="w-16 h-16 bg-thriller-base border border-white/10 rounded-full flex items-center justify-center group-hover:border-thriller-accent transition-colors duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7 text-thriller-muted group-hover:text-thriller-accent transition-colors duration-300">
+                                    <path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z" />
+                                    <path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z" />
+                                  </svg>
+                            </div>
+                            <span class="mt-3 text-sm uppercase tracking-widest text-thriller-muted group-hover:text-thriller-light transition-colors duration-300">Email</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center border-t border-white/5 text-thriller-muted/50 text-sm bg-thriller-base z-10">
+        <p>© 2025 Vivek Sinha. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function showTab(tabId) {
+            // 1. Hide all tabs
+            const tabs = document.querySelectorAll('.tab-content');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+
+            // 2. Show the selected tab
+            const selectedTab = document.getElementById(tabId);
+            if (selectedTab) {
+                selectedTab.classList.add('active');
+            }
+
+            // 3. Update active state of navigation buttons
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('bg-gray-200', 'font-semibold');
+                // link.classList.add('text-thriller-muted'); // Optional: reset text color if you want
+            });
+
+            const activeLink = document.getElementById('nav-' + tabId);
+            if (activeLink) {
+                activeLink.classList.add('bg-gray-200', 'font-semibold');
+                // activeLink.classList.remove('text-thriller-muted'); // Optional
+            }
+            
+            // Scroll to top when switching tabs on mobile for better UX
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
